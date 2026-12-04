@@ -4,6 +4,7 @@
  * @returns {string} The camel case string.
  */
 export function dashedToCamel(str) {
+    if (typeof str !== 'string') return '';
     const parts = str.split('-');
     for (let i = 1; i < parts.length; i++) {
         parts[i] = parts[i].charAt(0).toUpperCase() + parts[i].slice(1);
