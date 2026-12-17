@@ -57,7 +57,7 @@ export function decodeURIComponentSafe(value) {
     if (!value || typeof value !== 'string') {
         return value;
     }
-    return decodeURIComponent(value.replace(/%(?![0-9][0-9a-fA-F]+)/g, '%25'));
+    return decodeURIComponent(value.replace(/%(?!\d[\da-fA-F]+)/g, '%25'));
 }
 
 /**
@@ -101,7 +101,8 @@ export function removeURLOrigin(url = typeof window !== 'undefined' ? window?.lo
     try {
         const _url = new URL(url);
         return url.replace(_url.origin, '');
-    } catch (error) {
+        // eslint-disable-next-line sonarjs/no-ignored-exceptions
+    } catch (_error) {
         if (typeof window !== 'undefined' && window.location) {
             return url.replace(window.location.origin, '');
         }
