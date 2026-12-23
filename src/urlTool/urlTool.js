@@ -101,7 +101,6 @@ export function removeURLOrigin(url = typeof window !== 'undefined' ? window?.lo
     try {
         const _url = new URL(url);
         return url.replace(_url.origin, '');
-        // eslint-disable-next-line sonarjs/no-ignored-exceptions
     } catch (_error) {
         if (typeof window !== 'undefined' && window.location) {
             return url.replace(window.location.origin, '');

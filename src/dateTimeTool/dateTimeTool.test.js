@@ -1,4 +1,3 @@
-/* eslint-disable sonarjs/no-duplicate-string */
 import { describe, test, expect } from '@jest/globals';
 import {
     getTimeString,
