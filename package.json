@@ -3,7 +3,7 @@
     "publishConfig": {
         "access": "public"
     },
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "Isomorphic utilities for javascript projects that work both in nodejs and browser environments",
     "keywords": [
         "javascript",
@@ -29,6 +29,7 @@
         "prepublishOnly": "npm run build && npm run check:types && npm run lint && npm test"
     },
     "exports": {
+        "./arpadroid.config": "./src/arpadroid.config.js",
         ".": {
             "types": "./dist/@types/types.compiled.d.ts",
             "import": "./src/index.js"
@@ -79,6 +80,7 @@
         }
     },
     "files": [
+        "src/arpadroid.config.js",
         "src/index.js",
         "src/types.d.ts",
         "src/arrayTool/arrayTool.js",
