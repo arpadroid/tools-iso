@@ -229,7 +229,7 @@ export function editURL(url, params = {}, encode = true) {
     let rv = url;
     const urlParts = url.split('?');
     /** @type {Record<string, unknown>} */
-    const queryObject = getURLParams(url) || {};
+    const queryObject = url.includes('?') ? getURLParams(url) : {};
     rv = urlParts[0];
     for (const param in params) {
         if (!Object.prototype.hasOwnProperty.call(params, param)) {

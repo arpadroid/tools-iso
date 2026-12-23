@@ -262,6 +262,12 @@ describe('urlTool', () => {
             expect(editedUrl).toBe('https://example.com/path?param1=value1');
         });
 
+        it('should handle a relative URL without query string', () => {
+            const url = '/path';
+            expect(editURL(url, {})).toBe('/path');
+            expect(editURL(url, { param1: 'value1' })).toBe('/path?param1=value1');
+        });
+
         it('should handle encode option', () => {
             const url = 'https://example.com';
             const params = { param: 'hello world' };
