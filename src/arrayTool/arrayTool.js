@@ -1,7 +1,8 @@
 /**
  * Returns a new array with unique values.
- * @param {unknown[]} array - The input array.
- * @returns {unknown[]} - The array with unique values.
+ * @template T
+ * @param {T[]} array - The input array.
+ * @returns {T[]} - The array with unique values.
  */
 export function arrayUnique(array) {
     return [...new Set(array)];
@@ -39,7 +40,7 @@ export function areArraysEqual(array1, array2) {
  * Sorts an array of objects by a specified key.
  * @param {Record<string, unknown>[]} array - The input array.
  * @param {string | null} key - The key to sort by.
- * @param {string} direction - The sort direction.
+ * @param {string} direction - Use `asc` or `desc`.
  * @returns {Record<string, unknown>[]} - The sorted array.
  */
 export function sortObjectArrayByKey(array, key, direction = 'asc') {
@@ -56,9 +57,9 @@ export function sortObjectArrayByKey(array, key, direction = 'asc') {
 /**
  * Searches an array of objects for a query within specified fields and returns the results.
  * @param {Record<string, unknown>[]} array - The input array.
- * @param {unknown | string} query - The search query.
- * @param {string[]} searchFields - The fields to search.
- * @returns {Record<string, unknown>[]} - The filtered array.
+ * @param {unknown | string} query - Text or value to match.
+ * @param {string[]} searchFields - Object keys to inspect while matching.
+ * @returns {Record<string, unknown>[]} Matching objects, or a shallow copy when empty.
  */
 export function searchObjectArray(array = [], query, searchFields = ['name']) {
     if (!query) return [...array];

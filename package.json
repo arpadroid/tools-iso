@@ -10,6 +10,7 @@
     ],
     "types": "./dist/@types/types.compiled.d.ts",
     "type": "module",
+    "sideEffects": false,
     "scripts": {
         "build": "arpadroid-build --minify",
         "test": "arpadroid-test --jest",
@@ -20,7 +21,9 @@
         "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
         "clean": "arpadroid-clean",
         "check:types": "arpadroid-check-types",
-        "initialize": "arpadroid-initialize"
+        "lint": "arpadroid-lint src",
+        "initialize": "arpadroid-initialize",
+        "prepublishOnly": "npm run build && npm run check:types && npm run lint && npm test"
     },
     "exports": {
         ".": {
@@ -42,6 +45,14 @@
         "./functionTool": {
             "types": "./dist/@types/functionTool/functionTool.d.ts",
             "default": "./src/functionTool/functionTool.js"
+        },
+        "./htmlTool": {
+            "types": "./dist/@types/htmlTool/htmlTool.iso.d.ts",
+            "default": "./src/htmlTool/htmlTool.iso.js"
+        },
+        "./fileTool": {
+            "types": "./dist/@types/fileTool/fileTool.iso.d.ts",
+            "default": "./src/fileTool/fileTool.iso.js"
         },
         "./objectTool": {
             "types": "./dist/@types/objectTool/objectTool.d.ts",
@@ -65,10 +76,28 @@
         }
     },
     "files": [
-        "src/",
-        "scripts/",
-        "dist/",
+        "src/index.js",
+        "src/types.d.ts",
+        "src/arrayTool/arrayTool.js",
+        "src/csvTool/csvTool.js",
+        "src/dateTimeTool/dateTimeTool.js",
+        "src/fileTool/fileTool.iso.js",
+        "src/functionTool/functionTool.js",
+        "src/functionTool/functionTool.types.d.ts",
+        "src/htmlTool/htmlTool.iso.js",
+        "src/htmlTool/htmlTool.types.d.ts",
+        "src/objectTool/objectTool.js",
+        "src/regexTool/regexTool.js",
+        "src/stringTool/stringTool.js",
+        "src/urlTool/urlTool.js",
+        "src/validationTool/validationTool.js",
+        "dist/@types/",
+        "!dist/@types/arpadroid.config.d.ts",
+        "!dist/@types/arpadroid.config.d.ts.map",
+        "!dist/@types/**/*.test.d.ts",
+        "!dist/@types/**/*.test.d.ts.map",
         "README.md",
+        "CHANGELOG.md",
         "LICENSE"
     ],
     "engines": {

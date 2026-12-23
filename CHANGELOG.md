@@ -1,0 +1,12 @@
+# Changelog
+
+All notable changes to `@arpadroid/tools-iso` will be documented in this file.
+
+## 0.0.1 - 2026-12-23
+
+- Added isomorphic array, CSV, date/time, function, file, HTML, object, regex, string, URL, and validation utilities.
+- Added ESM exports and TypeScript declarations for the package root and utility subpaths.
+- Added build, type-check, and test scripts for release validation.
+- Removed tests and generated test declarations from the published package.
+- Added package documentation, license, and publish-time validation.
+- Added shared `arpadroid-lint` publish validation through `@arpadroid/module`.
