@@ -1,5 +1,8 @@
 {
     "name": "@arpadroid/tools-iso",
+    "publishConfig": {
+        "access": "public"
+    },
     "version": "0.0.1",
     "description": "Isomorphic utilities for javascript projects that work both in nodejs and browser environments",
     "keywords": [
