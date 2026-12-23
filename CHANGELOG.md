@@ -2,6 +2,10 @@
 
 All notable changes to `@arpadroid/tools-iso` will be documented in this file.
 
+## 0.0.2 - 2026-12-23
+
+- Republished the complete generated `dist/@types` tree required by the root and utility subpath exports.
+
 ## 0.0.1 - 2026-12-23
 
 - Added isomorphic array, CSV, date/time, function, file, HTML, object, regex, string, URL, and validation utilities.
