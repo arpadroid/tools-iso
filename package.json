@@ -3,7 +3,7 @@
     "publishConfig": {
         "access": "public"
     },
-    "version": "0.0.4",
+    "version": "1.1.0",
     "description": "Isomorphic utilities for javascript projects that work both in nodejs and browser environments",
     "keywords": [
         "javascript",

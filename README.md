@@ -1,6 +1,6 @@
 # README - **_`@arpadroid/tools-iso`_**
 
-![version](https://img.shields.io/badge/version-0.0.1-lightblue)
+![version](https://img.shields.io/badge/version-1.1.0-lightblue)
 ![node version](https://img.shields.io/badge/node-%3E%3D18.0.0-lightyellow)
 ![npm version](https://img.shields.io/badge/npm-%3E%3D9.0.0-pink)
 
