@@ -312,17 +312,11 @@ describe('DateTimeTool', () => {
         });
 
         test('should return a time ago string with day of the week', () => {
-            const monday = setDateToMonday(new Date());
+            const monday = setDateToMonday(new Date(2026, 0, 5, 22, 45));
             const friday = new Date(monday);
             friday.setDate(monday.getDate() + 4);
             const timeAgo = getTimeAgo(monday, friday);
-            let day = 'Monday';
-            if (monday.getDay() === new Date().getDay()) {
-                day = 'Today';
-            } else if (monday.getDay() === (new Date().getDay() + 7) % 7) {
-                day = 'Yesterday';
-            }
-            expect(timeAgo).toBe(`${day} at ` + formatDate(monday, 'HH:mm'));
+            expect(timeAgo).toBe('Monday at 22:45');
         });
 
         test('should return a time ago string with a custom format', () => {
