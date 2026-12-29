@@ -26,7 +26,7 @@
         "check:types": "arpadroid-check-types",
         "lint": "arpadroid-lint src",
         "initialize": "arpadroid-initialize",
-        "prepublishOnly": "npm run build && npm run check:types && npm run lint && npm test"
+        "prepublishOnly": "arpadroid-prepublish"
     },
     "exports": {
         "./arpadroid.config": "./src/arpadroid.config.js",
