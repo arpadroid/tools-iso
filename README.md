@@ -8,6 +8,21 @@
 
 > Isomorphic JavaScript utilities for browser and Node.js projects. The package has no runtime dependencies and ships ES modules with TypeScript declarations.
 
+<details class="toc">
+<summary><strong>📑 Table Of Contents</strong></summary>
+
+- [Features](#-features)
+- [Installation](#installation)
+- [Quick Start](#-quick-start)
+- [API Reference](#-api-reference)
+- [Module Format and Types](#-module-format-and-types)
+- [Development](#-development)
+- [Arpadroid Ecosystem](#-arpadroid-ecosystem)
+- [Contributing](#contributing)
+- [License](#-license)
+
+</details>
+
 ## ✨ Features
 
 🧰 **Shared Utilities** - Small, focused helpers for arrays, objects, strings, URLs, dates, validation, and more<br>
